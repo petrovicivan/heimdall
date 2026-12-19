@@ -3,12 +3,12 @@
     {
       "domain": "jazas.rs",
       "error": "type NoneType doesn't define __round__ method",
-      "timestamp": "2026-12-18 22:37:21"
+      "timestamp": "2026-12-19 01:52:39"
     },
     {
       "domain": "jazas.org.rs",
       "error": "type NoneType doesn't define __round__ method",
-      "timestamp": "2026-12-18 22:37:24"
+      "timestamp": "2026-12-19 01:52:52"
     },
     {
       "domain": "saobracaj.rs",
@@ -23,7 +23,7 @@
       "whois_ok": true,
       "ssl_ok": true,
       "http_ok": true,
-      "http_response_time_ms": 272.47900000000004,
+      "http_response_time_ms": 257.576,
       "resolved_ip": "92.205.108.122"
     },
     {
@@ -39,18 +39,18 @@
       "whois_ok": true,
       "ssl_ok": true,
       "http_ok": true,
-      "http_response_time_ms": 620.777,
-      "resolved_ip": "172.67.197.14"
+      "http_response_time_ms": 745.028,
+      "resolved_ip": "104.21.21.82"
     },
     {
       "domain": "biciklizam.rs",
       "error": "type NoneType doesn't define __round__ method",
-      "timestamp": "2026-12-18 22:37:28"
+      "timestamp": "2026-12-19 01:52:56"
     },
     {
       "domain": "ubuntu.rs",
       "error": "type NoneType doesn't define __round__ method",
-      "timestamp": "2026-12-18 22:37:29"
+      "timestamp": "2026-12-19 01:52:57"
     },
     {
       "domain": "ubuntu.org.rs",
@@ -65,33 +65,33 @@
       "whois_ok": true,
       "ssl_ok": true,
       "http_ok": false,
-      "http_response_time_ms": 46.821,
-      "resolved_ip": "104.21.66.65"
+      "http_response_time_ms": 26.415000000000003,
+      "resolved_ip": "172.67.201.137"
     },
     {
       "domain": "raspberry.rs",
       "error": "type NoneType doesn't define __round__ method",
-      "timestamp": "2026-12-18 22:37:31"
+      "timestamp": "2026-12-19 01:52:59"
     },
     {
       "domain": "raspberry.org.rs",
       "error": "type NoneType doesn't define __round__ method",
-      "timestamp": "2026-12-18 22:37:32"
+      "timestamp": "2026-12-19 01:53:00"
     },
     {
       "domain": "joomla.rs",
       "error": "type NoneType doesn't define __round__ method",
-      "timestamp": "2026-12-18 22:37:58"
+      "timestamp": "2026-12-19 01:54:04"
     },
     {
       "domain": "joomla.org.rs",
       "error": "type NoneType doesn't define __round__ method",
-      "timestamp": "2026-12-18 22:38:25"
+      "timestamp": "2026-12-19 01:55:07"
     },
     {
       "domain": "obito.rs",
       "error": "type NoneType doesn't define __round__ method",
-      "timestamp": "2026-12-18 22:38:26"
+      "timestamp": "2026-12-19 01:55:09"
     },
     {
       "domain": "zavese.org",
@@ -106,7 +106,7 @@
       "whois_ok": true,
       "ssl_ok": true,
       "http_ok": true,
-      "http_response_time_ms": 3238.6659999999997,
+      "http_response_time_ms": 3023.359,
       "resolved_ip": "3.125.96.137"
     },
     {
@@ -122,7 +122,7 @@
       "whois_ok": true,
       "ssl_ok": true,
       "http_ok": true,
-      "http_response_time_ms": 705.582,
+      "http_response_time_ms": 2448.298,
       "resolved_ip": "3.125.96.137"
     },
     {
@@ -138,7 +138,7 @@
       "whois_ok": false,
       "ssl_ok": true,
       "http_ok": true,
-      "http_response_time_ms": 686.75,
+      "http_response_time_ms": 2366.416,
       "resolved_ip": "3.125.96.137"
     },
     {
@@ -154,7 +154,7 @@
       "whois_ok": true,
       "ssl_ok": true,
       "http_ok": true,
-      "http_response_time_ms": 2723.192,
+      "http_response_time_ms": 3343.3639999999996,
       "resolved_ip": "3.125.96.137"
     },
     {
@@ -170,10 +170,10 @@
       "whois_ok": true,
       "ssl_ok": true,
       "http_ok": true,
-      "http_response_time_ms": 2926.3599999999997,
+      "http_response_time_ms": 1898.8100000000002,
       "resolved_ip": "3.125.96.137"
     }
   ],
-  "last_updated": "2026-12-18 22:37:16",
-  "ip_address": "51.57.83.193"
+  "last_updated": "2026-12-19 01:52:35",
+  "ip_address": "4.155.221.113"
 }
