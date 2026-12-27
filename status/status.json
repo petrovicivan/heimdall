@@ -3,17 +3,28 @@
     {
       "domain": "jazas.rs",
       "error": "type NoneType doesn't define __round__ method",
-      "timestamp": "2026-12-27 14:12:12"
+      "timestamp": "2026-12-27 19:24:36"
     },
     {
       "domain": "jazas.org.rs",
       "error": "type NoneType doesn't define __round__ method",
-      "timestamp": "2026-12-27 14:12:16"
+      "timestamp": "2026-12-27 19:24:40"
     },
     {
       "domain": "saobracaj.rs",
-      "error": "type NoneType doesn't define __round__ method",
-      "timestamp": "2026-12-27 14:12:19"
+      "whois_expiry": "2027-01-04",
+      "ssl_expiry": "2027-02-21",
+      "nameservers": [
+        "ns2.istanco.com",
+        "ns1.istanco.com"
+      ],
+      "registrar": "Stanco d.o.o.",
+      "http_status": 200,
+      "whois_ok": false,
+      "ssl_ok": true,
+      "http_ok": true,
+      "http_response_time_ms": 214.66299999999998,
+      "resolved_ip": "92.205.108.122"
     },
     {
       "domain": "biciklizam.com",
@@ -28,18 +39,18 @@
       "whois_ok": true,
       "ssl_ok": true,
       "http_ok": true,
-      "http_response_time_ms": 754.494,
-      "resolved_ip": "172.67.197.14"
+      "http_response_time_ms": 959.423,
+      "resolved_ip": "172.64.80.1"
     },
     {
       "domain": "biciklizam.rs",
       "error": "type NoneType doesn't define __round__ method",
-      "timestamp": "2026-12-27 14:12:23"
+      "timestamp": "2026-12-27 19:24:45"
     },
     {
       "domain": "ubuntu.rs",
       "error": "type NoneType doesn't define __round__ method",
-      "timestamp": "2026-12-27 14:12:24"
+      "timestamp": "2026-12-27 19:24:45"
     },
     {
       "domain": "ubuntu.org.rs",
@@ -54,33 +65,33 @@
       "whois_ok": true,
       "ssl_ok": true,
       "http_ok": false,
-      "http_response_time_ms": 20.857,
-      "resolved_ip": "104.21.66.65"
+      "http_response_time_ms": 16.665,
+      "resolved_ip": "172.64.80.1"
     },
     {
       "domain": "raspberry.rs",
       "error": "type NoneType doesn't define __round__ method",
-      "timestamp": "2026-12-27 14:12:25"
+      "timestamp": "2026-12-27 19:24:46"
     },
     {
       "domain": "raspberry.org.rs",
       "error": "type NoneType doesn't define __round__ method",
-      "timestamp": "2026-12-27 14:12:26"
+      "timestamp": "2026-12-27 19:24:48"
     },
     {
       "domain": "joomla.rs",
       "error": "type NoneType doesn't define __round__ method",
-      "timestamp": "2026-12-27 14:12:52"
+      "timestamp": "2026-12-27 19:25:17"
     },
     {
       "domain": "joomla.org.rs",
       "error": "type NoneType doesn't define __round__ method",
-      "timestamp": "2026-12-27 14:13:27"
+      "timestamp": "2026-12-27 19:25:47"
     },
     {
       "domain": "obito.rs",
       "error": "type NoneType doesn't define __round__ method",
-      "timestamp": "2026-12-27 14:13:28"
+      "timestamp": "2026-12-27 19:25:48"
     },
     {
       "domain": "zavese.org",
@@ -95,7 +106,7 @@
       "whois_ok": true,
       "ssl_ok": false,
       "http_ok": true,
-      "http_response_time_ms": 2562.53,
+      "http_response_time_ms": 573.218,
       "resolved_ip": "3.125.96.137"
     },
     {
@@ -111,7 +122,7 @@
       "whois_ok": true,
       "ssl_ok": false,
       "http_ok": true,
-      "http_response_time_ms": 554.762,
+      "http_response_time_ms": 1660.611,
       "resolved_ip": "3.125.96.137"
     },
     {
@@ -127,7 +138,7 @@
       "whois_ok": false,
       "ssl_ok": false,
       "http_ok": true,
-      "http_response_time_ms": 2761.715,
+      "http_response_time_ms": 2203.121,
       "resolved_ip": "3.125.96.137"
     },
     {
@@ -143,7 +154,7 @@
       "whois_ok": true,
       "ssl_ok": false,
       "http_ok": true,
-      "http_response_time_ms": 670.005,
+      "http_response_time_ms": 666.6959999999999,
       "resolved_ip": "3.125.96.137"
     },
     {
@@ -159,10 +170,10 @@
       "whois_ok": true,
       "ssl_ok": false,
       "http_ok": true,
-      "http_response_time_ms": 609.047,
+      "http_response_time_ms": 492.44,
       "resolved_ip": "3.125.96.137"
     }
   ],
-  "last_updated": "2026-12-27 14:12:08",
-  "ip_address": "51.8.121.170"
+  "last_updated": "2026-12-27 19:24:34",
+  "ip_address": "20.175.24.120"
 }
